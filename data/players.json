@@ -218,5 +218,10 @@
     "player_id": 44,
     "name": "최대성",
     "active": true
+  },
+  {
+    "player_id": 45,
+    "name": "최상규",
+    "active": true
   }
 ]

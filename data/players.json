@@ -8,5 +8,10 @@
     "player_id": 2,
     "name": "양남2",
     "active": true
+  },
+  {
+    "player_id": 3,
+    "name": "강으뜸",
+    "active": true
   }
 ]

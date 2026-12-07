@@ -198,5 +198,10 @@
     "player_id": 40,
     "name": "이창희",
     "active": true
+  },
+  {
+    "player_id": 41,
+    "name": "이하늘",
+    "active": true
   }
 ]

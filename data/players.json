@@ -118,5 +118,10 @@
     "player_id": 24,
     "name": "김용식",
     "active": true
+  },
+  {
+    "player_id": 25,
+    "name": "김영훈",
+    "active": true
   }
 ]

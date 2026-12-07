@@ -1,16 +1,52 @@
 [
   {
     "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
     "player_id": 1,
     "appearance": 1,
     "goals": 0,
-    "assists": 0
+    "assists": 0,
+    "mvp": 0
   },
   {
     "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
     "player_id": 2,
     "appearance": 1,
     "goals": 0,
-    "assists": 0
+    "assists": 0,
+    "mvp": 0
+  },
+  {
+    "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
+    "player_id": 3,
+    "appearance": 1,
+    "goals": 2,
+    "assists": 0,
+    "mvp": 1
+  },
+  {
+    "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
+    "player_id": 4,
+    "appearance": 1,
+    "goals": 0,
+    "assists": 2,
+    "mvp": 0
+  },
+  {
+    "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
+    "player_id": 5,
+    "appearance": 1,
+    "goals": 0,
+    "assists": 0,
+    "mvp": 0
   }
 ]

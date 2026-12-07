@@ -158,5 +158,10 @@
     "player_id": 32,
     "name": "박창수",
     "active": true
+  },
+  {
+    "player_id": 33,
+    "name": "방성수",
+    "active": true
   }
 ]

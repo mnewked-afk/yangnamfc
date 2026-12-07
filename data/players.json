@@ -188,5 +188,10 @@
     "player_id": 38,
     "name": "이광훈",
     "active": true
+  },
+  {
+    "player_id": 39,
+    "name": "이순정",
+    "active": true
   }
 ]

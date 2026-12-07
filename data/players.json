@@ -103,5 +103,10 @@
     "player_id": 21,
     "name": "김건태",
     "active": true
+  },
+  {
+    "player_id": 22,
+    "name": "김대겸",
+    "active": true
   }
 ]

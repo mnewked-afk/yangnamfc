@@ -193,5 +193,10 @@
     "player_id": 39,
     "name": "이순정",
     "active": true
+  },
+  {
+    "player_id": 40,
+    "name": "이창희",
+    "active": true
   }
 ]

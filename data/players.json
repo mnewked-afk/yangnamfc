@@ -243,5 +243,10 @@
     "player_id": 49,
     "name": "한영주",
     "active": true
+  },
+  {
+    "player_id": 50,
+    "name": "김슴베",
+    "active": true
   }
 ]

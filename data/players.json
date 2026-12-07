@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "player_id": 1,
+    "name": "양남1",
+    "active": true
+  }
+]

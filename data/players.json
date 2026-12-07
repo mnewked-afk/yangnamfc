@@ -13,5 +13,10 @@
     "player_id": 3,
     "name": "강으뜸",
     "active": true
+  },
+  {
+    "player_id": 4,
+    "name": "양종문",
+    "active": true
   }
 ]

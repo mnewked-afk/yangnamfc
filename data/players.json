@@ -88,5 +88,10 @@
     "player_id": 18,
     "name": "이경수",
     "active": true
+  },
+  {
+    "player_id": 19,
+    "name": "김인재",
+    "active": true
   }
 ]

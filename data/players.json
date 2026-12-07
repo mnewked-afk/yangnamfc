@@ -93,5 +93,10 @@
     "player_id": 19,
     "name": "김인재",
     "active": true
+  },
+  {
+    "player_id": 20,
+    "name": "김강산",
+    "active": true
   }
 ]

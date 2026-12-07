@@ -208,5 +208,10 @@
     "player_id": 42,
     "name": "장충남",
     "active": true
+  },
+  {
+    "player_id": 43,
+    "name": "조찬익",
+    "active": true
   }
 ]

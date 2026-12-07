@@ -143,5 +143,10 @@
     "player_id": 29,
     "name": "노성기",
     "active": true
+  },
+  {
+    "player_id": 30,
+    "name": "민세훈",
+    "active": true
   }
 ]

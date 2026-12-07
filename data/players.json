@@ -83,5 +83,10 @@
     "player_id": 17,
     "name": "서희범",
     "active": true
+  },
+  {
+    "player_id": 18,
+    "name": "이경수",
+    "active": true
   }
 ]

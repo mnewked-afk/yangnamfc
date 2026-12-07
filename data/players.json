@@ -33,5 +33,10 @@
     "player_id": 7,
     "name": "서정섭",
     "active": true
+  },
+  {
+    "player_id": 8,
+    "name": "김양식",
+    "active": true
   }
 ]

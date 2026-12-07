@@ -18,5 +18,10 @@
     "player_id": 4,
     "name": "양종문",
     "active": true
+  },
+  {
+    "player_id": 5,
+    "name": "김훈탁",
+    "active": true
   }
 ]

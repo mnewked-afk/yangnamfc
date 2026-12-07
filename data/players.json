@@ -163,5 +163,10 @@
     "player_id": 33,
     "name": "방성수",
     "active": true
+  },
+  {
+    "player_id": 34,
+    "name": "신상일",
+    "active": true
   }
 ]

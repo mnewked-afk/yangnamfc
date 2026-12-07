@@ -178,5 +178,10 @@
     "player_id": 36,
     "name": "유달수",
     "active": true
+  },
+  {
+    "player_id": 37,
+    "name": "윤지동",
+    "active": true
   }
 ]

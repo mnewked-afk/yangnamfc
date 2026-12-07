@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
+    "player_id": 3,
+    "appearance": 1,
+    "goals": 0,
+    "assists": 0,
+    "mvp": 0,
+    "defense_mvp": 0
+  },
+  {
+    "match_date": "2026-12-13",
+    "opponent": "동성FC",
+    "venue": "하남종합운동장",
+    "player_id": 4,
+    "appearance": 1,
+    "goals": 0,
+    "assists": 0,
+    "mvp": 0,
+    "defense_mvp": 0
+  }
+]

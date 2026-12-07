@@ -68,5 +68,10 @@
     "player_id": 14,
     "name": "신삼균",
     "active": true
+  },
+  {
+    "player_id": 15,
+    "name": "김영효",
+    "active": true
   }
 ]

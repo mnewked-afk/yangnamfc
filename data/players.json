@@ -108,5 +108,10 @@
     "player_id": 22,
     "name": "김대겸",
     "active": true
+  },
+  {
+    "player_id": 23,
+    "name": "김동권",
+    "active": true
   }
 ]

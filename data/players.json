@@ -228,5 +228,10 @@
     "player_id": 46,
     "name": "최완호",
     "active": true
+  },
+  {
+    "player_id": 47,
+    "name": "최재길",
+    "active": true
   }
 ]

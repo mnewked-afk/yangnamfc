@@ -58,5 +58,10 @@
     "player_id": 12,
     "name": "이동춘",
     "active": true
+  },
+  {
+    "player_id": 13,
+    "name": "정준규",
+    "active": true
   }
 ]

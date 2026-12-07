@@ -213,5 +213,10 @@
     "player_id": 43,
     "name": "조찬익",
     "active": true
+  },
+  {
+    "player_id": 44,
+    "name": "최대성",
+    "active": true
   }
 ]

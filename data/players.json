@@ -3,5 +3,10 @@
     "player_id": 1,
     "name": "양남1",
     "active": true
+  },
+  {
+    "player_id": 2,
+    "name": "양남2",
+    "active": true
   }
 ]

@@ -48,5 +48,10 @@
     "player_id": 10,
     "name": "이광현",
     "active": true
+  },
+  {
+    "player_id": 11,
+    "name": "심종섭",
+    "active": true
   }
 ]

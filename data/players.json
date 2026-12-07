@@ -128,5 +128,10 @@
     "player_id": 26,
     "name": "김주현",
     "active": true
+  },
+  {
+    "player_id": 27,
+    "name": "김태완",
+    "active": true
   }
 ]

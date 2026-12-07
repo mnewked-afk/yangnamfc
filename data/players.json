@@ -203,5 +203,10 @@
     "player_id": 41,
     "name": "이하늘",
     "active": true
+  },
+  {
+    "player_id": 42,
+    "name": "장충남",
+    "active": true
   }
 ]

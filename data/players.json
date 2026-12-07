@@ -43,5 +43,10 @@
     "player_id": 9,
     "name": "오삼종",
     "active": true
+  },
+  {
+    "player_id": 10,
+    "name": "이광현",
+    "active": true
   }
 ]

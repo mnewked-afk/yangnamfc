@@ -53,5 +53,10 @@
     "player_id": 11,
     "name": "심종섭",
     "active": true
+  },
+  {
+    "player_id": 12,
+    "name": "이동춘",
+    "active": true
   }
 ]

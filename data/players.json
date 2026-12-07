@@ -223,5 +223,10 @@
     "player_id": 45,
     "name": "최상규",
     "active": true
+  },
+  {
+    "player_id": 46,
+    "name": "최완호",
+    "active": true
   }
 ]

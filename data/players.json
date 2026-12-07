@@ -148,5 +148,10 @@
     "player_id": 30,
     "name": "민세훈",
     "active": true
+  },
+  {
+    "player_id": 31,
+    "name": "박정규",
+    "active": true
   }
 ]

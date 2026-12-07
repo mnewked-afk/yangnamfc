@@ -238,5 +238,10 @@
     "player_id": 48,
     "name": "한승훈",
     "active": true
+  },
+  {
+    "player_id": 49,
+    "name": "한영주",
+    "active": true
   }
 ]

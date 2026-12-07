@@ -173,5 +173,10 @@
     "player_id": 35,
     "name": "신희철",
     "active": true
+  },
+  {
+    "player_id": 36,
+    "name": "유달수",
+    "active": true
   }
 ]

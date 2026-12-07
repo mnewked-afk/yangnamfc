@@ -168,5 +168,10 @@
     "player_id": 34,
     "name": "신상일",
     "active": true
+  },
+  {
+    "player_id": 35,
+    "name": "신희철",
+    "active": true
   }
 ]

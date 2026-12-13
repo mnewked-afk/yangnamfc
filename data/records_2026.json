@@ -5,7 +5,7 @@
     "venue": "가동초",
     "player_id": 3,
     "appearance": 1,
-    "goals": 0,
+    "goals": 1,
     "assists": 1,
     "mvp": 0,
     "defense_mvp": 0
@@ -126,7 +126,7 @@
     "venue": "가동초",
     "player_id": 20,
     "appearance": 1,
-    "goals": 1,
+    "goals": 2,
     "assists": 1,
     "mvp": 0,
     "defense_mvp": 0
@@ -159,7 +159,7 @@
     "venue": "가동초",
     "player_id": 25,
     "appearance": 1,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "mvp": 0,
     "defense_mvp": 0

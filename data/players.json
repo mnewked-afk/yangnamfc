@@ -248,5 +248,10 @@
     "player_id": 50,
     "name": "김슴베",
     "active": true
+  },
+  {
+    "player_id": 51,
+    "name": "용병(평화회장님)",
+    "active": true
   }
 ]

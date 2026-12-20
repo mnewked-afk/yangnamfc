@@ -263,5 +263,10 @@
     "player_id": 53,
     "name": "용병(평화환생님)",
     "active": true
+  },
+  {
+    "player_id": 54,
+    "name": "용병(평화윙백님)",
+    "active": true
   }
 ]

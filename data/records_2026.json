@@ -566,7 +566,7 @@
     "venue": "뚝섬잔디",
     "player_id": 3,
     "appearance": 1,
-    "goals": 0,
+    "goals": 1,
     "assists": 0,
     "mvp": 0,
     "defense_mvp": 0
@@ -733,6 +733,17 @@
     "appearance": 1,
     "goals": 0,
     "assists": 0,
+    "mvp": 0,
+    "defense_mvp": 0
+  },
+  {
+    "match_date": "2026-12-27",
+    "opponent": "평화,광양",
+    "venue": "뚝섬잔디",
+    "player_id": 27,
+    "appearance": 1,
+    "goals": 0,
+    "assists": 1,
     "mvp": 0,
     "defense_mvp": 0
   },

@@ -699,7 +699,7 @@
     "player_id": 17,
     "appearance": 1,
     "goals": 0,
-    "assists": 0,
+    "assists": 1,
     "mvp": 0,
     "defense_mvp": 0
   },
@@ -764,7 +764,7 @@
     "venue": "뚝섬잔디",
     "player_id": 27,
     "appearance": 1,
-    "goals": 0,
+    "goals": 1,
     "assists": 2,
     "mvp": 0,
     "defense_mvp": 0

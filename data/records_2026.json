@@ -755,8 +755,8 @@
     "appearance": 1,
     "goals": 0,
     "assists": 1,
-    "mvp": 0,
-    "defense_mvp": 0
+    "mvp": 1,
+    "defense_mvp": 1
   },
   {
     "match_date": "2026-12-27",
